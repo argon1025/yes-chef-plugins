@@ -1,0 +1,9 @@
+{
+  "plugin.name": "Issue example",
+  "plugin.description": "Set the task title from a sample issue.",
+  "source.open": "Open issues",
+  "node.set-title": "Set task title",
+  "field.key": "Issue key",
+  "field.summary": "Summary",
+  "field.title": "Task title"
+}

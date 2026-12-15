@@ -1,0 +1,13 @@
+{
+  "name": "yes-chef-plugin-sample-issues",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "yesChef": {
+    "apiVersion": 1,
+    "name": "%plugin.name%",
+    "description": "%plugin.description%",
+    "icon": "icon.svg"
+  }
+}

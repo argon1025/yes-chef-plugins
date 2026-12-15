@@ -1,0 +1,9 @@
+{
+  "plugin.name": "이슈 예제",
+  "plugin.description": "예제 이슈를 골라 작업 제목을 바꿉니다.",
+  "source.open": "열린 이슈",
+  "node.set-title": "작업 제목 변경",
+  "field.key": "이슈 키",
+  "field.summary": "요약",
+  "field.title": "작업 제목"
+}

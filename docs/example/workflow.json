@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "name": "이슈로 작업 제목 변경",
+  "input": {
+    "type": "object",
+    "properties": { "key": { "type": "string" }, "summary": { "type": "string" } },
+    "required": ["key", "summary"]
+  },
+  "triggers": [
+    {
+      "id": "pick",
+      "on": "manual",
+      "from": { "use": "sample-issues/open" },
+      "inputs": { "key": "item.key", "summary": "item.summary" }
+    }
+  ],
+  "start": "rename",
+  "nodes": [
+    {
+      "id": "rename",
+      "name": "작업 제목 변경",
+      "type": "plugin",
+      "use": "sample-issues/set-title",
+      "inputs": { "key": "input.key", "summary": "input.summary" }
+    }
+  ],
+  "edges": []
+}
