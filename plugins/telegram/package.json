@@ -1,0 +1,18 @@
+{
+  "name": "yes-chef-plugin-telegram",
+  "version": "1.1.0",
+  "description": "Send messages and files, edit progress messages, ask questions with buttons, and start yes-chef workflows from messages allowed users send to a Telegram bot.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "keywords": [
+    "yes-chef-plugin",
+    "telegram"
+  ],
+  "yesChef": {
+    "apiVersion": 1,
+    "name": "%plugin.name%",
+    "description": "%plugin.description%",
+    "icon": "icon.svg"
+  }
+}

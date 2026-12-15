@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "telegram",
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "name": {
+        "en": "Telegram",
+        "ko": "텔레그램"
+      },
+      "description": {
+        "en": "Sends messages and files with a Telegram bot, edits progress messages, asks questions with buttons and waits for the answer, and starts workflows from messages allowed users send to the bot.",
+        "ko": "텔레그램 봇으로 메시지와 파일을 보내고, 진행 상황 메시지를 수정하고, 버튼으로 묻고 답을 기다리며, 허용 사용자가 봇에 보낸 메시지로 워크플로를 시작합니다."
+      },
+      "icon": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KICA8IS0tIOyiheydtOu5hO2Wieq4sC4g7ZmU66m07J2AIOyVhOydtOy9mOydhCDsg4HsnpAg7KCE7LK066GcIOuztOydtOuvgOuhnChBVi0xMikg67Cw6rK96rmM7KeAIOq3uOumveuLiOuLpC4gPGltZz7roZwg67O07JesIOq4gOyekCDsg4nsnYQg66y866Ck67Cb7KeAIOuqu+2VmOuvgOuhnCDsg4nsnYQg7KeB7KCRIOyggeyKteuLiOuLpC4gLS0+CiAgPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNSIgZmlsbD0iIzBFQTVFOSIvPgogIDxnIHRyYW5zZm9ybT0ibWF0cml4KDAuNzIgMCAwIDAuNzIgMi45IDMuNikiPgogICAgPHBhdGggZD0iTTIxIDMgMyAxMC41bDcuNSAzTDIxIDNaIiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cGF0aCBkPSJNMjEgMyAxMC41IDEzLjVsMyA3LjVMMjEgM1oiIGZpbGw9IiNFMEYyRkUiLz4KICAgIDxwYXRoIGQ9Ik0yMSAzIDMgMTAuNWw3LjUgMyAzIDcuNUwyMSAzWk0yMSAzIDEwLjUgMTMuNSIgc3Ryb2tlPSIjMDc1OTg1IiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPC9nPgo8L3N2Zz4K",
+      "files": {
+        "package.json": "e6a619b1990264d80de57c966610ce12eedd0a6b7a43842ad20ff9d0f164f6d0",
+        "index.js": "7d79e0764eaad141d613e7a789827d0936ca9842131753ff4c9b5d1fb6b1d8f0",
+        "icon.svg": "8a6f1495ad563c043614b15a2be55268804a3f8c6e85afeabd9cce1d18fbc605",
+        "package.nls.json": "42cd86c2614afb608a43b0f3786d0e06723e42eedf350c9ddb1751a18d911474",
+        "package.nls.ko.json": "51fa365f393650f421eedb8f2c38334ee245961b93c3f9ceb6d821487b10b808"
+      }
+    }
+  ]
+}
