@@ -2,6 +2,27 @@
   "version": 1,
   "plugins": [
     {
+      "id": "slack",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "name": {
+        "en": "Slack",
+        "ko": "슬랙"
+      },
+      "description": {
+        "en": "Sends messages and files with a Slack bot, reads threads, asks questions answered by emoji or thread reply, and starts workflows from channel messages or messages marked with an emoji.",
+        "ko": "슬랙 봇으로 메시지와 파일을 보내고, 스레드를 읽고, 이모지나 답글로 묻고 답을 기다리며, 채널 메시지나 이모지를 단 메시지로 워크플로를 시작합니다."
+      },
+      "icon": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KICA8IS0tIOyxhOuEkOydhCDrnLvtlZjripQgIy4g7ZmU66m07J2AIOyVhOydtOy9mOydhCDsg4HsnpAg7KCE7LK066GcIOuztOydtOuvgOuhnCDrsLDqsr3quYzsp4Ag6re466aw64ukLiA8aW1nPuuhnCDrs7Tsl6wg6riA7J6QIOyDieydhCDrrLzroKTrsJvsp4Ag66q77ZWY66+A66GcIOyDieydhCDsp4HsoJEg7KCB64qU64ukLiAtLT4KICA8cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjNEExNTRCIi8+CiAgPGcgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMTAuMiA1LjUgOC42IDE4LjUiIHN0cm9rZT0iIzM2QzVGMCIvPgogICAgPHBhdGggZD0iTTE1LjQgNS41IDEzLjggMTguNSIgc3Ryb2tlPSIjMkVCNjdEIi8+CiAgICA8cGF0aCBkPSJNNi4yIDkuNkgxOC40IiBzdHJva2U9IiNFQ0IyMkUiLz4KICAgIDxwYXRoIGQ9Ik01LjYgMTQuNEgxNy44IiBzdHJva2U9IiNGMDUxN0YiLz4KICA8L2c+Cjwvc3ZnPgo=",
+      "files": {
+        "package.json": "b3815ef2232c2e5c3432efa997485060ea40e659c805bc2d695bcc96ba666b5b",
+        "index.js": "11eae4b974212f9618b35bd0b2561cceefa48c9bbff6de9fb27340942175c8c6",
+        "icon.svg": "ec93d95092243ed03ed68a224cccce531dd740a555094c35b9b7eb50d5cb5dd9",
+        "package.nls.json": "70fa0e9ccc998ffcd95501178884b9838525d95d122761d9a0c2ddcf0b1442c2",
+        "package.nls.ko.json": "c7aae55a0d9ad4846979250ce156758442542cd0901f78d9bb385aed6cd1e920"
+      }
+    },
+    {
       "id": "telegram",
       "version": "1.1.0",
       "apiVersion": 1,
