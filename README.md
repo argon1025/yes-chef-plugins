@@ -5,6 +5,7 @@ yes-chef에서 **플러그인 → 공식 플러그인 마켓**을 열고 원하�
 | 플러그인 | 기능 |
 | --- | --- |
 | [텔레그램](plugins/telegram/README.md) | 메시지·파일 전송, 진행 상황 수정, 질문과 답변, 새 메시지 목록 |
+| [슬랙](plugins/slack/README.md) | 이모지·채널 메시지로 작업 시작, 스레드 읽기, 메시지·파일 전송, 이모지·답글로 승인과 답변 받기 |
 
 ## 플러그인 개발
 
@@ -23,6 +24,8 @@ yes-chef에서 **플러그인 → 공식 플러그인 마켓**을 열고 원하�
 ```sh
 node --test docs/example/plugin.test.mjs
 ```
+
+슬랙 플러그인은 실제 슬랙에 요청하지 않고 `node --test test/slack.test.mjs`로 테스트합니다.
 
 프로필 설정과 외부 응답을 기다리는 노드는 [텔레그램 구현](plugins/telegram/index.js)을 참고하세요.
 

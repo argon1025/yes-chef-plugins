@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <!-- 채널을 뜻하는 #. 화면은 아이콘을 상자 전체로 보이므로 배경까지 그린다. <img>로 보여 글자 색을 물려받지 못하므로 색을 직접 적는다. -->
+  <rect width="24" height="24" rx="5" fill="#4A154B"/>
+  <g stroke-width="2.2" stroke-linecap="round">
+    <path d="M10.2 5.5 8.6 18.5" stroke="#36C5F0"/>
+    <path d="M15.4 5.5 13.8 18.5" stroke="#2EB67D"/>
+    <path d="M6.2 9.6H18.4" stroke="#ECB22E"/>
+    <path d="M5.6 14.4H17.8" stroke="#F0517F"/>
+  </g>
+</svg>
